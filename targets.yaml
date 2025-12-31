@@ -1,0 +1,30 @@
+targets:
+  - name: "TorLinks"
+    url: "http://torlinksge6enmcyyuxjpjkoouw4oorgdgeo7ftnq3zodj7g2zxi3kyd.onion/"
+
+  - name: "HeLL Forum"
+    url: "http://hell2ker5i3xsy6szrl2pulaqo3jhcz6pt7ffdxtuqjqiycvmlkcddqd.onion/"
+
+  - name: "BreakingBad"
+    url: "http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/"
+
+  - name: "CryptBB"
+    url: "http://cryptbbtg65gibadeeo2awe3j7s6evg7eklserehqr4w4e2bis5tebid.onion/"
+
+  - name: "DEF CON Forums"
+    url: "http://ezdhgsy2aw7zg54z6dqsutrduhl22moami5zv2zt6urr6vub7gs6wfad.onion/"
+    
+  - name: "HACK THE BOX"
+    url: "http://forum.hackthebox.com/"
+    
+  - name: "DARK2WEB" 
+    url: "http://dark2webklvrieo4sg2olixbnod66tvirpec7hxjnkmxbcrtd2jipkad.onion/"
+     
+  - name:   "Suprbay"
+    url: "http://suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq4ulcad.onion/Forum-Programming-Development"
+    
+  - name: "GERKI TOR "
+    url: "http://gerkifrm6ga4yh6iivdijl6i5wjsvslgmxgauwpf4qldeyv5rmo55fid.onion/"
+   
+  - name: "Kernal"
+    url: "http://cumshitudpemjs4exlopowrjlxj4gw7z3tvelx3wxkbqyihxkulyvpid.onion/"

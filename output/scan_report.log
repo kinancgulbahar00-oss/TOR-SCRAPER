@@ -1,0 +1,49 @@
+[INFO] 2025-12-31 19:36:52 | Scraping: HeLL Forum
+[ERR] 2025-12-31 19:36:57 | HeLL Forum -> page load error net::ERR_PROXY_CONNECTION_FAILED
+[INFO] 2025-12-31 19:37:13 | Scraping: Suprbay
+[ERR] 2025-12-31 19:37:17 | Suprbay -> page load error net::ERR_PROXY_CONNECTION_FAILED
+[INFO] 2025-12-31 19:38:28 | Program terminated
+[INFO] 2025-12-31 19:38:39 | Scraping: Suprbay
+[SUCCESS] 2025-12-31 19:38:51 | Suprbay -> Screenshot saved
+[INFO] 2025-12-31 19:39:53 | Scraping: DARK2WEB
+[SUCCESS] 2025-12-31 19:40:36 | DARK2WEB -> Screenshot saved
+[INFO] 2025-12-31 19:40:58 | Scraping: BreakingBad
+[SUCCESS] 2025-12-31 19:41:06 | BreakingBad -> Screenshot saved
+[INFO] 2025-12-31 19:45:54 | Scraping: TorLinks
+[SUCCESS] 2025-12-31 19:46:03 | TorLinks -> Screenshot saved
+[INFO] 2025-12-31 19:46:03 | Scraping: HeLL Forum
+[SUCCESS] 2025-12-31 19:46:13 | HeLL Forum -> Screenshot saved
+[INFO] 2025-12-31 19:46:13 | Scraping: BreakingBad
+[SUCCESS] 2025-12-31 19:46:21 | BreakingBad -> Screenshot saved
+[INFO] 2025-12-31 19:46:21 | Scraping: Hack The Box
+[SUCCESS] 2025-12-31 19:46:39 | Hack The Box -> Screenshot saved
+[INFO] 2025-12-31 19:46:40 | Scraping: CryptBB
+[SUCCESS] 2025-12-31 19:46:49 | CryptBB -> Screenshot saved
+[INFO] 2025-12-31 19:46:49 | Scraping: DEF CON Forums
+[SUCCESS] 2025-12-31 19:47:23 | DEF CON Forums -> Screenshot saved
+[INFO] 2025-12-31 19:47:23 | Scraping: DARK2WEB
+[SUCCESS] 2025-12-31 19:47:56 | DARK2WEB -> Screenshot saved
+[INFO] 2025-12-31 19:47:56 | Scraping: Suprbay
+[SUCCESS] 2025-12-31 19:48:08 | Suprbay -> Screenshot saved
+[INFO] 2025-12-31 19:48:08 | Scraping: GERKI TOR 
+[SUCCESS] 2025-12-31 19:48:24 | GERKI TOR  -> Screenshot saved
+[INFO] 2025-12-31 19:48:25 | Scraping: Kernal
+[SUCCESS] 2025-12-31 19:48:36 | Kernal -> Screenshot saved
+[INFO] 2025-12-31 19:48:42 | Program terminated
+[INFO] 2025-12-31 21:10:40 | Scraping: BreakingBad
+[INFO] 2025-12-31 21:10:43 | HTTP check OK -> http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/ Status: 200 OK
+[SUCCESS] 2025-12-31 21:10:52 | BreakingBad -> Screenshot saved
+[INFO] 2025-12-31 21:34:04 | Scraping: DEF CON Forums
+[INFO] 2025-12-31 21:34:14 | HTTP check OK -> https://ezdhgsy2aw7zg54z6dqsutrduhl22moami5zv2zt6urr6vub7gs6wfad.onion/ Status: 200 OK
+[SUCCESS] 2025-12-31 21:34:41 | DEF CON Forums -> Screenshot saved
+[ERR] 2025-12-31 22:38:51 | targets.yaml okunamadi: yaml: line 19: did not find expected key
+[ERR] 2025-12-31 22:38:59 | targets.yaml okunamadi: yaml: line 19: did not find expected key
+[INFO] 2025-12-31 22:40:56 | Scraping: DEF CON Forums
+[ERR] 2025-12-31 22:41:00 | DEF CON Forums -> HTTP check failed: Get "http://ezdhgsy2aw7zg54z6dqsutrduhl22moami5zv2zt6urr6vub7gs6wfad.onion/": socks connect tcp 127.0.0.1:9150->ezdhgsy2aw7zg54z6dqsutrduhl22moami5zv2zt6urr6vub7gs6wfad.onion:80: unknown error connection refused
+[ERR] 2025-12-31 22:41:05 | DEF CON Forums -> page load error net::ERR_SOCKS_CONNECTION_FAILED
+[INFO] 2025-12-31 22:42:45 | Scraping: BreakingBad
+[INFO] 2025-12-31 22:42:51 | HTTP check OK -> http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/ Status: 200 OK
+[SUCCESS] 2025-12-31 22:43:06 | BreakingBad -> Screenshot saved
+[INFO] 2025-12-31 22:43:47 | Scraping: CryptBB
+[INFO] 2025-12-31 22:43:54 | HTTP check OK -> http://cryptbbtg65gibadeeo2awe3j7s6evg7eklserehqr4w4e2bis5tebid.onion/ Status: 200 OK
+[SUCCESS] 2025-12-31 22:44:08 | CryptBB -> Screenshot saved
